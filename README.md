@@ -1,6 +1,6 @@
 # Hi, I'm Ludo 👋
 
-**Backend developer from Germany.** I build APIs, cloud infrastructure and digital products with TypeScript – from a clear idea to reliable operation.
+**Backend developer.** I build APIs, cloud infrastructure and digital products with TypeScript – from a clear idea to reliable operation.
 
 🌐 **Portfolio:** [ludoo.dev](https://ludoo.dev) · 🇬🇧 [English version](https://ludoo.dev/en/)
 
@@ -11,11 +11,13 @@
 
 | Project | What it is |
 | --- | --- |
-| 🪐 **[GalaxyBot](https://ludoo.dev/en/projects#galaxybot)** | A Discord bot for community support, ticketing and team management. Live at [galaxybot.app](https://galaxybot.app). |
-| 🔐 **[CipherDrop](https://github.com/Ludoo0/CipherDrop)** | Zero-knowledge sharing: messages and files are encrypted in the browser before they are stored or shared. |
-| 🗂️ **[SpaceTodo](https://github.com/Ludoo0/spaceTodo)** | A web app that organises tasks and notes by areas of life, with OIDC login. |
-| 🖥️ **[Proxmox Homelab](https://ludoo.dev/en/projects#homelab)** | Self-hosted environment for production services, monitoring, backups and safe experiments. |
-| 🌐 **[ludoo.dev](https://ludoo.dev)** | My portfolio: prerendered React, Bun backend, nginx and Docker. |
+| 🪐 **[GalaxyBot](https://ludoo.dev/en/projects/galaxybot)** | I contributed to a Discord bot for community support, ticketing and team management. Live at [galaxybot.app](https://galaxybot.app). |
+| 🔐 **[CipherDrop](https://ludoo.dev/en/projects/cipherdrop)** | Zero-knowledge sharing: messages and files are encrypted in the browser before they are stored or shared. |
+| 🗂️ **[SpaceTodo](https://ludoo.dev/en/projects/spacetodo)** | A web app that organises tasks and notes by areas of life, with OIDC login. |
+| 🖥️ **[Proxmox Homelab](https://ludoo.dev/en/projects/homelab)** | Self-hosted environment for production services, monitoring, backups and safe experiments. |
+| 🎄 **[Techvent](https://ludoo.dev/en/projects/techvent)** | A tech advent calendar: 24 doors, 24 technologies, about 30 minutes a day from the shell to microcontrollers. Open source. |
+| ✍️ **[Eigenhand](https://ludoo.dev/en/projects/eigenhand)** | Typed text in your own handwriting, exported as real, editable strokes for Goodnotes. Self-hosted, no AI. |
+| 🌐 **[ludoo.dev](https://ludoo.dev)** | My portfolio: Astro, nginx and Docker. |
 
 ➡️ More details on each project: **[ludoo.dev/projects](https://ludoo.dev/en/projects)**
 
