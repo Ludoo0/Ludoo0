@@ -15,7 +15,6 @@
 | 🔐 **[CipherDrop](https://ludoo.dev/en/projects/cipherdrop)** | Zero-knowledge sharing: messages and files are encrypted in the browser before they are stored or shared. |
 | 🗂️ **[SpaceTodo](https://ludoo.dev/en/projects/spacetodo)** | A web app that organises tasks and notes by areas of life, with OIDC login. |
 | 🖥️ **[Proxmox Homelab](https://ludoo.dev/en/projects/homelab)** | Self-hosted environment for production services, monitoring, backups and safe experiments. |
-| 🎄 **[Techvent](https://ludoo.dev/en/projects/techvent)** | A tech advent calendar: 24 doors, 24 technologies, about 30 minutes a day from the shell to microcontrollers. Open source. |
 | ✍️ **[Eigenhand](https://ludoo.dev/en/projects/eigenhand)** | Typed text in your own handwriting, exported as real, editable strokes for Goodnotes. Self-hosted, no AI. |
 | 🌐 **[ludoo.dev](https://ludoo.dev)** | My portfolio: Astro, nginx and Docker. |
 
