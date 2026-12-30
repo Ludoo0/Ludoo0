@@ -12,10 +12,12 @@
 | Project | What it is |
 | --- | --- |
 | 🪐 **[GalaxyBot](https://ludoo.dev/en/projects/galaxybot)** | I contributed to a Discord bot for community support, ticketing and team management. Live at [galaxybot.app](https://galaxybot.app). |
-| 🔐 **[CipherDrop](https://ludoo.dev/en/projects/cipherdrop)** | Zero-knowledge sharing: messages and files are encrypted in the browser before they are stored or shared. |
+| 🔐 **[CipherDrop](https://ludoo.dev/en/projects/cipherdrop)** | Self-destructing messages and files, encrypted in the browser before they reach the server. |
 | 🗂️ **[SpaceTodo](https://ludoo.dev/en/projects/spacetodo)** | A web app that organises tasks and notes by areas of life, with OIDC login. |
 | 🖥️ **[Proxmox Homelab](https://ludoo.dev/en/projects/homelab)** | Self-hosted environment for production services, monitoring, backups and safe experiments. |
 | ✍️ **[Eigenhand](https://ludoo.dev/en/projects/eigenhand)** | Typed text in your own handwriting, exported as real, editable strokes for Goodnotes. Self-hosted, no AI. |
+| 📻 **[Yamaha Remote](https://github.com/Ludoo0/yamaha-remote)** | A self-hosted web remote and MCP server for Yamaha MusicCast receivers, without an account or cloud. |
+| 🎒 **[schul-mcp](https://github.com/Ludoo0/schul-mcp)** | Read-only MCP servers for WebUntis and itslearning that redact personal data. |
 | 🌐 **[ludoo.dev](https://ludoo.dev)** | My portfolio: Astro, nginx and Docker. |
 
 ➡️ More details on each project: **[ludoo.dev/projects](https://ludoo.dev/en/projects)**
